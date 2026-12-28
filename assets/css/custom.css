@@ -1,3 +1,9 @@
+:root {
+    --MENU-WIDTH-S: 14.375rem;
+    --MENU-WIDTH-M: 14.375rem;
+    --MENU-WIDTH-L: 16rem;
+}
+
 /* .inline-copy-to-clipboard-button{
     display: none !important;
 }

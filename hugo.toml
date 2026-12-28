@@ -6,7 +6,6 @@ theme = 'hugo-theme-relearn'
 enableEmoji = true
 
 [params]
-  additionalCSS = ["css/custom.css"]
   disableInlineCopyToClipBoard = true
 
   [[params.themeVariant]]
