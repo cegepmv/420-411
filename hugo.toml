@@ -1,4 +1,41 @@
-baseURL = 'https://cegepmv.github.io/420-411'
-theme = 'hugo-theme-relearn'
-languageCode = 'en-us'
+baseURL = 'https://cegepmv.github.io/420-411/'
+languageCode = 'fr-ca'
+defaultContentLanguage = 'fr'
 title = 'Interface humain-machine'
+theme = 'hugo-theme-relearn'
+enableEmoji = true
+
+[params]
+  additionalCSS = ["css/custom.css"]
+  disableInlineCopyToClipBoard = true
+
+  [[params.themeVariant]]
+    auto = []
+    identifier = 'relearn-auto'
+    name = 'Relearn Light/Dark'
+
+  [[params.themeVariant]]
+    identifier = 'zen-light'
+
+  [[params.themeVariant]]
+    identifier = 'zen-dark'
+
+  [[params.themeVariant]]
+    identifier = 'neon'
+
+  [[params.themeVariant]]
+    identifier = 'learn'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = false
+    noClasses = false
+    style = "dracula"
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
