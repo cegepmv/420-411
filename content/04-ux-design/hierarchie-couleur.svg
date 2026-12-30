@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="335" viewBox="0 0 800 335" role="img" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Hiérarchie visuelle par la couleur</title>
+<rect x="1" y="1" width="798" height="333" rx="12" fill="#f8fafc" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="40" y="48" font-size="17" fill="#1f2937" font-weight="700" text-anchor="start" >Sans couleur d&#x27;accent</text>
+<rect x="40" y="64" width="340" height="210" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<rect x="56" y="84" width="96" height="170" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="104" y="116" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle" >Base</text>
+<text x="104" y="160" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle" >5 $</text>
+<rect x="66" y="204" width="76" height="32" rx="6" fill="#d1d5db" stroke="none" stroke-width="1.5"/><text x="104.0" y="224.55" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle" >Choisir</text>
+<rect x="162" y="84" width="96" height="170" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="210" y="116" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle" >Standard</text>
+<text x="210" y="160" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle" >10 $</text>
+<rect x="172" y="204" width="76" height="32" rx="6" fill="#d1d5db" stroke="none" stroke-width="1.5"/><text x="210.0" y="224.55" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle" >Choisir</text>
+<rect x="268" y="84" width="96" height="170" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="316" y="116" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle" >Pro</text>
+<text x="316" y="160" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle" >20 $</text>
+<rect x="278" y="204" width="76" height="32" rx="6" fill="#d1d5db" stroke="none" stroke-width="1.5"/><text x="316.0" y="224.55" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle" >Choisir</text>
+<text x="420" y="48" font-size="17" fill="#1f2937" font-weight="700" text-anchor="start" >Avec une couleur d&#x27;accent</text>
+<rect x="420" y="64" width="340" height="210" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<rect x="436" y="84" width="96" height="170" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="484" y="116" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle" >Base</text>
+<text x="484" y="160" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle" >5 $</text>
+<rect x="446" y="204" width="76" height="32" rx="6" fill="#d1d5db" stroke="none" stroke-width="1.5"/><text x="484.0" y="224.55" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle" >Choisir</text>
+<rect x="542" y="84" width="96" height="170" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+<text x="590" y="116" font-size="15" fill="#2563eb" font-weight="700" text-anchor="middle" >Standard</text>
+<text x="590" y="160" font-size="24" fill="#2563eb" font-weight="700" text-anchor="middle" >10 $</text>
+<rect x="552" y="204" width="76" height="32" rx="6" fill="#2563eb" stroke="none" stroke-width="1.5"/><text x="590.0" y="224.55" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle" >Choisir</text>
+<rect x="648" y="84" width="96" height="170" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="696" y="116" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle" >Pro</text>
+<text x="696" y="160" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle" >20 $</text>
+<rect x="658" y="204" width="76" height="32" rx="6" fill="#d1d5db" stroke="none" stroke-width="1.5"/><text x="696.0" y="224.55" font-size="13" fill="#1f2937" font-weight="600" text-anchor="middle" >Choisir</text>
+<text x="400" y="308" font-size="17" fill="#6b7280" font-weight="400" text-anchor="middle" >La couleur attire le regard vers l&#x27;option à mettre en évidence.</text>
+</svg>

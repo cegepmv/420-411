@@ -13,7 +13,8 @@
   display: none !important;
 } */
 
-details {
+/* :not(.box) : ne pas toucher aux encadrés du thème (notice/expand), rendus avec <details class="box"> */
+details:not(.box) {
   margin-top: 1rem;
   padding: 0.5rem 1rem;
   border: 1px solid #ccc;
@@ -25,7 +26,7 @@ details {
   overflow: hidden;
 }
 
-details[open] {
+details:not(.box)[open] {
   width: 100%;
   background-color: var(--SECONDARY-color) !important;
   overflow: auto;
@@ -33,7 +34,7 @@ details[open] {
 }
 
 /* Keep summary clickable and visible at the top */
-summary {
+details:not(.box) > summary {
   font-weight: bold;
   cursor: pointer;
   outline: none;

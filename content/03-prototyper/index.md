@@ -1,15 +1,16 @@
 +++
 title = "Prototyper"
 weight = 3
+menuPre = "3. "
 +++
 
-# 3.1 Pourquoi prototyper?
+## 3.1 Pourquoi prototyper?
 
 Créer un service, le lancer et réaliser qu'il ne fonctionne pas est non seulement problématique, mais aussi extrêmement coûteux. Faires des maquettes, puis un prototype, et le tester évite ce type de mésaventure.
 
 Prototyper permet de très rapidement formaliser des idées, les tester et réaliser si une piste fonctionne. Il est plus rapide et moins coûteux de corriger et tester un prototype qu'un produit ou service déjà développé.
 
-# 3.2 Différents prototypes
+## 3.2 Différents prototypes
 
 Un prototype ne se limite pas à une page ou un parcours sur un site ou une application. En fonction de nos projets, nous pouvons décider de tester différentes choses:
 
@@ -21,31 +22,31 @@ https://www.figma.com/fr-fr/wireframe-tool/?utm_source=google&utm_medium=cpc&utm
 
 - Une conversation avec la technique du magicien d'Oz ou un outil de prototype de conversation. Le technique du magicien d'Oz permet de simuler une interaction entre une utilisatrice ou un utilisateur et une interface. La personne ne sait pas qu'elle n'interagit pas avec une machine. 
 
-# 3.3 Figma
+## 3.3 Figma
 
-## Inscription à Figma
+### Inscription à Figma
 
 Création d'un compte étudiant (pro gratuit).
 
 Voir l'article suivant: https://www.figma.com/fr-fr/education/higher-education/
 
-## Sélection
+### Sélection
 
 Utilisation de la flèche et du clavier CTRL et SHIFT. Double clique pour sélectionner un élément enfant dans un élément parent. On peut également utiliser la touche ALT pour copier la sélection (ou CTRL-D pour dupliquer).
 
-## Frames
+### Frames
 
 En créant un frame, il vous est possible de choisir un prérèglage pour un téléphone par exemple. Vous pouvez utiliser plusieurs frames dans Figma. Vous pouvez également utiliser les layout grid pour avoir une référence pour placer les éléments dans votre frame.
 
-## Formes géométriques
+### Formes géométriques
 
 Dans Figma, il est possible de combiner plusieurs formes géométriques pour faire un bouton, un ensemble complexe de composantes, etc.
 
-## Composante
+### Composante
 
 Créer des instances, détacher des instances de composante, etc. Il est possible d'exporter vos composantes en format image (png, jpg) pour l'utiliser dans votre application ou votre site web.
 
-### UI Kits
+#### UI Kits
 
 Pour nous faciliter la vie, Figma nous propose des kits qui sont utilisés dans le développement tel que 
 Material Design Kit. Ce kit fournit jusqu'à 245 composants prêt à être utilisés. Pour ajouter ce kit, 
@@ -53,35 +54,35 @@ il vous faut aller dans le menu en haut à gauche (logo Figma) et choisir **Libr
 
 ![](uikits.png)
 
-### Propriétés pour réutiliser les composantes
+#### Propriétés pour réutiliser les composantes
 
 En ajoutant des propriétés à une composante, on augmente sa réusabilité. Il est donc possible de créer des instances et de changer en un clique son aparence. De plus, il est possible de détacher une instance d'une composante pour en créer une nouvelle.
 
 ![](composantepro.png)
 
-### Exportation des composantes en CSS, Android, etc.
+#### Exportation des composantes en CSS, Android, etc.
 
 Comme vous pouvez voir sur l'image ci-bas, vous aurez la possibilité d'exporter le style en CSS quand votre maquette sera terminée.
 
 ![](exportcss.png)
 
-### Publiez vos composantes
+#### Publiez vos composantes
 
 Si vous publiez vos composantes, il est possible de les réutiliser en récupérant vos librairies via l'onglet asset. Si vous avez créé des variants, vous pourrez choisir le variant de votre choix pour l'instance choisie.
 
-## Grilles et repères
+### Grilles et repères
 
 Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se faire, aller dans le menu principal et choisir dans View l'option Rulers. Il est plus facile de créer ces formes avec des repères. Cela applique un magnétisme sur les lignes repères.
 
 ![](layoutgrid.png)
 
-# Auto-Layout
+## Auto-Layout
 
 Change la disposition de vos composantes et change l'espace entre les éléments. On peut ajuster de façon regrouper l'espacement entre chaque composante et permettre d'harmoniser le contenu. On peut séparer l'espacement en faisant des groupes (CRTL-G). Il est alors possible de séparer les éléments du auto-layout en groupe.
 
 On peut disposer des éléments à la verticale, horizontale ou avec des sauts de ligne quand l'espace n'est plus suffisant dans le frame qui est configuré en auto-layout.
 
-# Contraintes
+## Contraintes
 
 ![](constraints.png)
 
@@ -93,7 +94,7 @@ On peut forcer la contraintes à gauche, gauche et droite, droite, etc.
 
 
 
-# Démo avec un plugin **Content Reel**
+## Démo avec un plugin **Content Reel**
 
 1. Création d'un frame de type iPhone 16 Pro. (Frame)
 2. Créer un rectancle avec un cercle et du texte pour le nom et le numéro de téléphone. (Forme)
@@ -110,28 +111,28 @@ On peut forcer la contraintes à gauche, gauche et droite, droite, etc.
 10. Après avoir sélectionné *Text* - *Full Name*
 ![](selectionName.png)
 
-# Prototypage dans Figma avec dev mode
+## Prototypage dans Figma avec dev mode
 
 Pour tester votre application dans Figma, vous devez cliquer sur Prototype en haut à droite. Ensuite, Sélectionnez
 un **device** pour le voir dans le format de votre appareil.
 
 ![](prototype.png)
 
-## Créer des interactions
+### Créer des interactions
 
 Créez plusieurs **frames** et lier les frames avec le **bouton** d'action pour déclencher un changement d'écran.
 
-### Points d'entrés et de retours
+#### Points d'entrés et de retours
 Vous pouvez configurer un point d'entré de votre simulation et le déplacer d'un écran à l'autre. Il est également
 possible de faire un retour en arrière en sélectionnant un bouton (vers back).
 
 ![](proto_flow.png)
 
-### Animation entre les entrées et sorties
+#### Animation entre les entrées et sorties
 
 Pour faire une transition plus en douceur, il est possible de choisir des animations entre les écrans.
 
-### Ready for dev
+#### Ready for dev
 
 Il est possible de mettre une section de votre travail en mode **ready for dev**. 
 
@@ -140,7 +141,7 @@ Après cette opération, vous pourrez récupérer les styles (avec les unités p
 
 
 
-# Référence
+## Référence
 
 Gladys Diandoki, *UX Writing Quand le contenu tranforme l'expérience*, Éditions Eyrolles (2022)
 

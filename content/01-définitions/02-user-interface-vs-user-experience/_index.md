@@ -69,9 +69,9 @@ Elle implique :
 > **La UX concerne ce que l’utilisateur ressent, la UI concerne ce qu’il voit, et l’interactivité concerne ce que le système fait en réponse.**
 
 
-# Exercice – UX ou UI ?
+## Exercice – UX ou UI ?
 
-## Objectif
+### Objectif
 Pour chaque situation ci-dessous, indiquez s’il s’agit principalement :
 - d’un **problème de UX (expérience utilisateur)**  
 - ou d’un **problème de UI (interface utilisateur)**  
@@ -80,7 +80,7 @@ Justifiez brièvement votre réponse (1 phrase).
 
 ---
 
-## Situation 1
+### Situation 1
 Une application bancaire permet d’effectuer des virements, mais l’utilisateur doit passer par **6 écrans différents** pour confirmer une simple opération.
 
 👉 Problème de :  
@@ -92,7 +92,7 @@ Justification :
 
 ---
 
-## Situation 2
+### Situation 2
 Un bouton « Valider » est présent, mais il est **gris très pâle sur fond blanc** et presque invisible.
 
 👉 Problème de :  
@@ -104,7 +104,7 @@ Justification :
 
 ---
 
-## Situation 3
+### Situation 3
 Un site web utilise des **icônes sans texte**, et l’utilisateur ne comprend pas ce que chaque icône signifie.
 
 👉 Problème de :  
@@ -116,7 +116,7 @@ Justification :
 
 ---
 
-## Situation 4
+### Situation 4
 Après avoir cliqué sur « Envoyer », **rien ne se passe** : aucun message, aucune animation, aucun feedback.
 
 👉 Problème de :  
@@ -128,7 +128,7 @@ Justification :
 
 ---
 
-## Situation 5
+### Situation 5
 Les informations importantes sont présentes, mais elles sont **mal organisées**, ce qui oblige l’utilisateur à chercher longtemps.
 
 👉 Problème de :  
@@ -140,7 +140,7 @@ Justification :
 
 ---
 
-## Situation 6
+### Situation 6
 Une application mobile fonctionne bien, mais les **polices sont trop petites** pour être lues confortablement.
 
 👉 Problème de :  
@@ -152,7 +152,7 @@ Justification :
 
 ---
 
-## Situation 7
+### Situation 7
 Un site web est très beau visuellement (couleurs, animations, typographie), mais l’utilisateur **ne sait jamais** quoi faire ensuite ni où cliquer pour atteindre son objectif.
 
 👉 Problème de :
@@ -162,7 +162,7 @@ Un site web est très beau visuellement (couleurs, animations, typographie), mai
 Justification :  
 ....................................................................
 
-# Le User-Driven Design (ou User-First Design)
+## Le User-Driven Design (ou User-First Design)
 
 C'est une approche de conception qui place **l’utilisateur** au centre de toutes les décisions de design.
 

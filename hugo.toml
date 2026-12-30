@@ -7,6 +7,7 @@ enableEmoji = true
 
 [params]
   disableInlineCopyToClipBoard = true
+  landingPageName = "<i class='fa-fw fas fa-home'></i> Accueil"
 
   [[params.themeVariant]]
     auto = []

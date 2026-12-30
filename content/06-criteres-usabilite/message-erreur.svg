@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" role="img" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Message d&#x27;erreur générique et message d&#x27;erreur utile</title>
+<rect x="1" y="1" width="798" height="348" rx="12" fill="#f8fafc" stroke="#d1d5db" stroke-width="1.5"/>
+<circle cx="51" cy="42" r="11" fill="#b91c1c"/><path d="M46.5 37.5l9 9m0-9l-9 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="70" y="48" font-size="17" fill="#b91c1c" font-weight="700" text-anchor="start" >Message générique</text>
+<circle cx="431" cy="42" r="11" fill="#15803d"/><path d="M426 42l3.6 4 6.6-8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="450" y="48" font-size="17" fill="#15803d" font-weight="700" text-anchor="start" >Message utile</text>
+<rect x="40" y="64" width="340" height="226" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="60" y="98" font-size="15" fill="#1f2937" font-weight="600" text-anchor="start" >Code postal</text>
+<rect x="420" y="64" width="340" height="226" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="440" y="98" font-size="15" fill="#1f2937" font-weight="600" text-anchor="start" >Code postal</text>
+<rect x="60" y="110" width="300" height="42" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="74" y="137" font-size="16" fill="#1f2937" font-weight="400" text-anchor="start" >H2X 1Y</text>
+<rect x="60" y="170" width="300" height="42" rx="6" fill="#fee2e2" stroke="none" stroke-width="1.5"/>
+<text x="74" y="196" font-size="15" fill="#b91c1c" font-weight="600" text-anchor="start" >Une erreur est survenue.</text>
+<rect x="60" y="230" width="110" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="1.5"/><text x="115.0" y="255.6" font-size="16" fill="#ffffff" font-weight="600" text-anchor="middle" >Envoyer</text>
+<rect x="440" y="110" width="300" height="42" rx="6" fill="#ffffff" stroke="#b91c1c" stroke-width="2.5"/>
+<text x="454" y="137" font-size="16" fill="#1f2937" font-weight="400" text-anchor="start" >H2X 1Y</text>
+<text x="440" y="176" font-size="15" fill="#b91c1c" font-weight="600" text-anchor="start" >Il manque un caractère au code postal.</text>
+<text x="440" y="200" font-size="15" fill="#6b7280" font-weight="400" text-anchor="start" >Format attendu : A1A 1A1</text>
+<rect x="440" y="230" width="110" height="40" rx="6" fill="#2563eb" stroke="none" stroke-width="1.5"/><text x="495.0" y="255.6" font-size="16" fill="#ffffff" font-weight="600" text-anchor="middle" >Envoyer</text>
+<text x="400" y="324" font-size="17" fill="#6b7280" font-weight="400" text-anchor="middle" >Un bon message dit ce qui ne va pas, où, et comment le corriger.</text>
+</svg>

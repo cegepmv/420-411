@@ -5,73 +5,79 @@ weight = 1
 
 A - Création de configuration i18n dans React
 
-# Création du projet
+## Création du projet
 
-    npm create vite@latest mon-i18n -- --template react
+```bash
+npm create vite@latest mon-i18n -- --template react
+cd mon-i18n
+npm install
+npm run dev
+```
 
-    cd mon-i18n
+## Validation de la création du projet
 
-    npm install
+Connectez-vous à l'adresse indiquée ( http://localhost:5173/ ) puis assurez-vous que tout fonctionne.
 
-    npm run dev
+## Ajout de la librairie react-i18next
 
-# Validation de la création du projet
+```bash
+npm install react-i18next i18next --save
+```
 
-Connectez-vous à l'adresse indiqué ( http://localhost:5173/ ) puis assurez-vous que tout fonctionne.
+Il faut aussi ajouter la librairie pour détecter la langue (important si vous récupérez le i18n.js).
 
-# Ajout de la librairie react-i18next
+```bash
+npm install i18next-http-backend i18next-browser-languagedetector --save
+```
 
-    npm install react-i18next i18next --save
+### Création du fichier de configuration i18n.js
 
-Il faut aussi ajouter la librairie pour détecter la langue (important si vous récupérer le i18n.js).
-
-    npm install i18next-http-backend i18next-browser-languagedetector --save
-
-
-## Création du fichier de configuration i18n.js
 Utilisez le fichier i18n.js à créer dans les instructions de la page de référence [ci-bas](https://react.i18next.com/latest/using-with-hooks).
 
+```js
+import i18n from 'i18next';
+import Backend from 'i18next-http-backend';
+import LanguageDetector from 'i18next-browser-languagedetector';
+import { initReactI18next } from 'react-i18next';
+import translationEn from "/public/locales/en/translation.json"
+import translationFr from "/public/locales/fr/translation.json"
 
-    import i18n from 'i18next';
-    import Backend from 'i18next-http-backend';
-    import LanguageDetector from 'i18next-browser-languagedetector';
-    import { initReactI18next } from 'react-i18next';
-    import translationEn from  "/public/locales/en/translation.json"
-    import translationFr from  "/public/locales/fr/translation.json"
+const resources = {
+  en: {
+    translation: translationEn,
+  },
+  fr: {
+    translation: translationFr,
+  }
+};
 
-    const resources = {
-      en: {
-        translation: translationEn,
-      }, 
-      fr: {
-        translation: translationFr,
-      }
-    };
-    
-    i18n
-        // load translation using http -> see /public/locales
-        // learn more: https://github.com/i18next/i18next-http-backend
-        .use(Backend)
-        // detect user language
-        // learn more: https://github.com/i18next/i18next-browser-languageDetector
-        .use(LanguageDetector)
-        // pass the i18n instance to react-i18next.
-        .use(initReactI18next)
-        // init i18next
-        // for all options read: https://www.i18next.com/overview/configuration-options
-        .init({
-            resources,
-            fallbackLng: 'en',
-            debug: true,
-    });
+i18n
+  // load translation using http -> see /public/locales
+  // learn more: https://github.com/i18next/i18next-http-backend
+  .use(Backend)
+  // detect user language
+  // learn more: https://github.com/i18next/i18next-browser-languageDetector
+  .use(LanguageDetector)
+  // pass the i18n instance to react-i18next.
+  .use(initReactI18next)
+  // init i18next
+  // for all options read: https://www.i18next.com/overview/configuration-options
+  .init({
+    resources,
+    fallbackLng: 'en',
+    debug: true,
+  });
 
-    export default i18n;
+export default i18n;
+```
 
-## Ajout de la librairie i18n dans votre App.js
+### Ajout de la librairie i18n dans votre App.jsx
 
-    import './i18n';
+```js
+import './i18n';
+```
 
-# Création d'une composante avec i18n
+## Création d'une composante avec i18n
 
 1. Faites un petit nettoyage dans App.jsx
 
@@ -82,32 +88,45 @@ Utilisez le fichier i18n.js à créer dans les instructions de la page de réfé
 4. Ajoutez votre Header dans le App.jsx pour voir son texte.
 
 5. Dans votre composante, utilisez ce hook pour utiliser les traductions.
-    
-        import { useTranslation } from 'react-i18next';
-        ...
-        const { t, i18n } = useTranslation();
 
-6. Utilisez la function **t** pour traduire un texte.
+   ```js
+   import { useTranslation } from 'react-i18next';
+   ...
+   const { t, i18n } = useTranslation();
+   ```
 
-        t('votre-choix')
+6. Utilisez la fonction **t** pour traduire un texte.
+
+   ```js
+   t('votre-choix')
+   ```
 
 7. Créez le fichier de traduction dans /public/locales/fr/translation.json
 
-    "votre-choix": "Votre choix"
+   ```json
+   {
+     "votre-choix": "Votre choix"
+   }
+   ```
 
-8. Testez votre page et ajouter les autres textes dans chaque langue au besoin.
+   {{% notice style="warning" title="Fichier anglais requis" %}}
+   Le fichier i18n.js importe aussi /public/locales/en/translation.json. Créez-le de la même façon, sinon l'import échoue.
+   {{% /notice %}}
 
-# Changer la langue par défaut
+8. Testez votre page et ajoutez les autres textes dans chaque langue au besoin.
 
-Il est possible tout dépendant de votre application, de changer la langue par défault.
+## Changer la langue par défaut
 
-    i18n.changeLanguage('en-US');
+Il est possible tout dépendant de votre application, de changer la langue par défaut.
+
+```js
+i18n.changeLanguage('en-US');
+```
 
 Tentez de créer un bouton pour changer la langue de votre choix.
 
 **Indice**: Utilisez le concept des hooks en React pour rendre l'expérience dynamique.
 
-
-# Référence
+## Référence
 
 https://react.i18next.com/latest/using-with-hooks

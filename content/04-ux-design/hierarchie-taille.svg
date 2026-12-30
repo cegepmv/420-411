@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="335" viewBox="0 0 800 335" role="img" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Hiérarchie visuelle par la taille</title>
+<rect x="1" y="1" width="798" height="333" rx="12" fill="#f8fafc" stroke="#d1d5db" stroke-width="1.5"/>
+<rect x="40" y="30" width="440" height="240" rx="8" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="260" y="165" font-size="110" fill="#ffffff" font-weight="800" text-anchor="middle" >1</text>
+<rect x="500" y="30" width="260" height="130" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="630" y="117" font-size="60" fill="#1f2937" font-weight="700" text-anchor="middle" >2</text>
+<rect x="500" y="180" width="120" height="90" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="560" y="236" font-size="30" fill="#1f2937" font-weight="600" text-anchor="middle" >3</text>
+<rect x="640" y="180" width="120" height="90" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="700" y="236" font-size="30" fill="#1f2937" font-weight="600" text-anchor="middle" >4</text>
+<text x="400" y="308" font-size="17" fill="#6b7280" font-weight="400" text-anchor="middle" >L&#x27;élément le plus grand est vu en premier, les plus petits ensuite.</text>
+</svg>

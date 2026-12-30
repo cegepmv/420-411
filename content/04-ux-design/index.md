@@ -1,20 +1,21 @@
 +++
 title = "UX - Design de l'expérience utilisateur"
 weight = 4
+menuPre = "4. "
 +++
 
-# 4.1 UX design signifie User Experience Design. 
+## 4.1 UX design signifie User Experience Design. 
 En Français, il s’agit du design de l’expérience utilisateur. Il est souvent confondu avec l’UI design car les deux notions sont proches, même si l’une est complémentaire de l’autre. [L’UI design] correspond au design de l’interface utilisateur, c’est-à-dire au design en général : les couleurs, la mise en page, les formes, les visuels, etc.
 
-# 4.2 Qu’est-ce qui caractérise l’UX design ?
+## 4.2 Qu’est-ce qui caractérise l’UX design ?
 A l’inverse, l’UX design n’est pas uniquement focalisé sur le design : la priorité est l’expérience utilisateur. Il s’agit d’anticiper les attentes des visiteurs, de rendre l’interface la plus ergonomique, intuitive, facile d’utilisation possible, en se basant sur les ressentis des utilisateurs. Même si cela touche tout de même au design de l’interface, l’UX design mêle ainsi des objectifs stratégiques, des paramètres technologiques et des problématiques de design de l’interface afin d’aider l’utilisateur à atteindre son but et tout cela à l’aide d’ateliers ux.
 
-# 4.3 7 principes UX
+## 4.3 7 principes UX
 
-## 4.3.1 - Centré utilisateur
+### 4.3.1 - Centré utilisateur
 Le design doit être centré sur l'utilisateur et il a préséance sur tous les autres principes plus bas. On doit concevoir un produit selon les besoins de l'utilisateur.
 
-## 4.3.2 - Consistance
+### 4.3.2 - Consistance
 L'usager doit reconnaître l'interface et avoir un sentiment de constance et de stabilité. L'expérience doit être familière et le consommateur doit s'y retrouver avec le moins d'effort possible.
 
 Vous pouvez utiliser un cadriciel (Framework) CSS pour vous aider à atteindre cet objectif. Voici une liste des meilleurs cadriciels CSS:
@@ -23,12 +24,12 @@ https://www.browserstack.com/guide/top-css-frameworks
 
 https://www.creativebloq.com/features/best-css-frameworks
 
-![](https://radiant.digital/insights/wp-content/uploads/2020/07/image-3.jpeg)
+![Un menu incohérent, où chaque lien a son propre style, et un menu cohérent, où tous les liens ont le même style](consistance.svg)
 
 
-## 4.3.3 - Adaptabilité
+### 4.3.3 - Adaptabilité
 
-# Le responsive Webdesign (RWD)
+## Le responsive Webdesign (RWD)
 Le Responsive design a été traduit en français par Design réactif/adapté/réceptif. Ce design permet de modifier la mise en page d’un site afin que le contenu s’adapte à l’écran quel que soit le terminal utilisé (smartphone, tablette, ordinateur de bureau, TV…). Il s’agit d’[adapter le site à toutes les résolutions](https://www.usabilis.com/responsive-webdesign-adapter-resolutions/). Autrement dit, les blocs de contenus (textes et images) se redimensionnent et se réorganisent en fonction de l’espace disponible sur l’écran.
 
 ![](https://www.usabilis.com/wp-content/uploads/2018/05/01-principe-Responsive-webDesign.jpg)
@@ -42,7 +43,7 @@ Des images flexibles/adaptatives dont la taille/résolution s’ajuste automatiq
 
 ![](https://www.usabilis.com/wp-content/uploads/2018/05/02-responsive-design-mobile-first.jpg)
 
-## Bootstap
+### Bootstap
 
 Bootstrap est le framework CSS le plus célèbre au monde. Ce dernier fournit une liste d’outils, des boutons et une grille, qui simplifient la création de design de sites et d’applications web. Pour maîtriser Bootstrap, il faut s’assurer de bien connaître les principaux langages front-end, à savoir : 
 
@@ -52,31 +53,31 @@ Bootstrap est le framework CSS le plus célèbre au monde. Ce dernier fournit un
 
 https://getbootstrap.com/
 
-## Émulateur responsive
+### Émulateur responsive
 
 Durant la [conception d’interface](https://www.usabilis.com/services/conception-interface.htm) responsive (permettant au site de s’adapter aux différents écrans : tablette, mobile et ordinateur), il est nécessaire de tester le résultat sur les différents terminaux afin d’éviter de mauvaises surprises. Vous pouvez le faire avec un bon émulateur responsive ! Google Chrome offre cette possibilité avec les outils Devtools.
 
-## Viewport resizer
+### Viewport resizer
 https://lab.maltewassermann.com/viewport-resizer/
 
 
-## 4.3.4 - Hiérarchie visuelle
+### 4.3.4 - Hiérarchie visuelle
 La hiérarchie visuelle d'une page permet à l'utilisateur de savoir où concentrer son attention, son regard. Cette hiérarchie ordonne l'information, et permet de guider l'utilisateur lors de son parcours ! Pour hiérarchiser les informations, plusieurs techniques peuvent être utilisées.
 
-### Varier les éléments de taille selon leur importance
-![](https://www.kameleoon.com/sites/default/files/uploads/003_hierarchie_visuelle_taille.png)
+#### Varier les éléments de taille selon leur importance
+![Quatre blocs de tailles différentes, numérotés selon l'ordre dans lequel le regard les remarque](hierarchie-taille.svg)
 
 Votre regard se concentre automatiquement sur l’élément le plus imposant. Si bien qu’il faut un effort supplémentaire pour se concentrer sur l’un des éléments de plus petite taille.
 
 La combinaison de couleurs est un must de la hiérarchie visuelle. En plus de vous aider à mettre en évidence - ou en retrait - les éléments de vos pages, la couleur peut donner de la personnalité au design de votre site. Voici quelques exemples qui sauront capter votre attention :
 
-![](https://www.kameleoon.com/sites/default/files/uploads/005_hierarchie_visuelle_couleur.png)
+![Trois forfaits tous gris, puis les mêmes forfaits avec celui du milieu mis en évidence en bleu](hierarchie-couleur.svg)
 
 Vous pouvez aussi orienter le regard de vos visiteurs en créant un point focal avec des jeux de contraste. En voici un exemple :
 
-![](https://www.kameleoon.com/sites/default/files/uploads/010_hierarchie_visuelle_couleur_contraste.png)
+![Un bouton jaune parmi des cercles gris foncé, qui devient le point focal](hierarchie-contraste.svg)
 
-### 4.3.5 Outil pour choisir un ensemble de couleur
+#### 4.3.5 Outil pour choisir un ensemble de couleur
 
 Pour vous aider à choisir un ensemble de couleur "compatible". Il est suggérer d'aller chercher les codes de couleurs sur le site coolors mentionné ci-bas.
 
@@ -90,18 +91,18 @@ https://colorhunt.co/
 
 Article complet: https://www.kameleoon.com/fr/blog/hierarchie-visuelle-optimiser-site
 
-## 4.3.6 - Contexte selon les circonstances
+### 4.3.6 - Contexte selon les circonstances
 Le contexte visuel se réfère à la présentation du contenu qui améliore la transmission du message d’un site Web.
 
 Par exemple, le site d’un architecte peut contenir un portfolio de projets couronnés de succès. C’est à la discrétion de l’utilisateur d'explorer ou non cette section expertise. Mais le contexte visuel dès le départ (l’utilisation d’images, de couleur, d'espace) garantira que les utilisateurs se ferons une idée des connaissances en design de bâtiment et en construction, ainsi que de l’expertise administrative de l’architecte.
 
-### Contexte selon les actions de l'utilisateur
+#### Contexte selon les actions de l'utilisateur
 
 La collecte d'information sur l'utilisateur permet de suggérer des actions personnalisées à celui-ci. Par exemple, Netflix propose des médias que vous étiez en train de regarder. Cela permet de faciliter le choix selon les goûts et les habitudes de l'utilisateur. Il faut donc encourager l'utilisateur à participer et à donner des récompenses en fonction de celle-ci. 
 
-![](https://clearbridgemobile.com/wp-content/uploads/2016/03/netflix-windows-10-e1498657990864.png)
+![Écran d'un service vidéo avec une rangée Continuer à regarder et des suggestions basées sur l'historique](contexte-continuer.svg)
 
-### Cookies et local storage: Les données utilisateurs qui servent au contexte des actions personnalisées
+#### Cookies et local storage: Les données utilisateurs qui servent au contexte des actions personnalisées
 
 Si vous souhaitez prendre des décisions basées sur des données, vos utilisateurs doivent accepter vos cookies. Les utilisateurs, en revanche, ignorent souvent les demandes de [consentement aux cookies](https://secureprivacy.ai/blog/what-are-cookies). Par conséquent, les propriétaires de sites Web veulent savoir où positionner [la bannière de cookies et la concevoir ](https://secureprivacy.ai/blog/beautiful-cookie-banner-designs)pour obtenir autant de consentements de cookies que possible. Les cookies sont lisibles côté serveur (maximum 4096 octets). Si vous n'avez pas besoin de lire le contenu du cookie côté serveur, vous pouvez utiliser le local storage (jusqu'à 10 mega octets). Par exemple, si la logique de votre application se trouve dans un javascript. Il est préférable de ne pas transférer cette information via un cookie.
 
@@ -134,10 +135,10 @@ https://clerk.com/blog/setting-and-using-cookies-in-react
 Voici comment utiliser localStorage dans React:
 https://blog.logrocket.com/using-localstorage-react-hooks/
 
-## 4.3.6 - Contrôles utilisateurs
+### 4.3.6 - Contrôles utilisateurs
 Il s’agit de la prise en compte par le système des actions explicites des utilisateurs et le contrôle qu’ont les utilisateurs sur le traitement de leurs actions. Ce sont donc les moyens destinés à permettre à l’utilisateur de maîtriser/contrôler les traitements.
 
-### 4.3.6.1 - Contrôle explicite
+#### 4.3.6.1 - Contrôle explicite
 
 Le critère Contrôle Explicite concerne à la fois la prise en compte par le système des actions explicites des utilisateurs et le contrôle qu’ont les utilisateurs sur le traitement de leurs actions.
 
@@ -148,7 +149,7 @@ La relation entre les actions de l’utilisateur et les réponses du système do
 - Seulement les actions demandées par l’utilisateur,
 - Au moment où il les demande.
 
-### 4.3.6.1.1 Actions explicites
+#### 4.3.6.1.1 Actions explicites
 
 Le critère Actions Explicites concerne la relation pouvant exister entre le fonctionnement de l’application et les actions des utilisateurs. Cette relation doit être explicite, c’est-à-dire que le système doit exécuter seulement les opérations demandées par l’utilisateur et pas d’autres et ce, au moment où il les demande.
 
@@ -158,7 +159,7 @@ L’utilisateur a le contrôle sur le traitement.
 
 
 
-### 4.3.6.1.2 Contrôle utilisateur
+#### 4.3.6.1.2 Contrôle utilisateur
 
 Réversibilité possibilité de revenir sur ses pas, d’annuler ses actions.
 
@@ -172,7 +173,7 @@ L’utilisateur doit toujours « avoir la main »
 
 Article: https://www.usabilis.com/controle-explicite-38-criteres-ergonomiques-de-bastien-scapin/
 
-## 4.3.7 - Accessibilité
+### 4.3.7 - Accessibilité
 La disposition croissante de ressources d’information sur le Web est passée d’une simple interface texte à des conceptions dynamiques et interactives. Bien que cette mesure ait permis aux utilisateurs de vivre une expérience plus créative et plus souple, il y a des risques que certains soient exclus parce qu’ils ne peuvent pas utiliser des méthodes d’accès standard.
 
 Raison d'augmenter l'accessibilité:
@@ -190,7 +191,7 @@ Technologie d'assistance:
 Article: https://lagrandeourse.design/blog/accessibilite-en-ux-focus/
 
 
-### Référence
+#### Référence
 https://www.usabilis.com/responsive-web-design-site-web-adaptatif/
 
 https://www.uxdesigninstitute.com/blog/ux-design-principles/

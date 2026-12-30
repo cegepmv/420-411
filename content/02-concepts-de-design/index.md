@@ -1,9 +1,10 @@
 +++
 title = "Introduction aux concepts de design"
 weight = 2
+menuPre = "2. "
 +++
 
-# Principes fondamentaux de l’interaction 
+## Principes fondamentaux de l’interaction 
 Principes inspirés du livre The design of everyday things écrit par Don Norman. <br/>Version française: Le Design des objets du quotidien. <br/><br/>
 Livre disponible en français: <br/>
 PDF: https://www.renaud-bray.com/Livre_Numerique_Produit.aspx?id=3310466&def=Design+des+objets+du+quotidien(Le)%2CNORMAN%2C+DONALD+A%2C9782212438338 <br/>
@@ -11,14 +12,14 @@ Papier: https://www.amazon.ca/-/fr/DON-NORMAN/dp/2212678835
 
 
 
-# 1. Conception centrée utilisateur (CCU) 
+## 1. Conception centrée utilisateur (CCU) 
 La conception centrée utilisateur ou CCU (HCD, Human Centered Design) est une 
 approche qui place en premier les besoins, les capacités et le comportement de l’humain. 
 Une conception intelligente commence par la compréhension de la psychologie et de la technologie. Elle nécessite 
 également une bonne communication, surtout entre la machine et l’homme, par l’indication des actions possibles 
 et de ce qui va se produire.
 
-# 2. Affordances
+## 2. Affordances
 L’affordance fait référence à la relation entre un objet physique et une personne
 (ou, en ce qui nous concerne, n’importe quel agent qui interagit, qu’il s’agisse d’un
 animal, d’un humain, d’une machine ou d’un robot). L’affordance décrit la relation 
@@ -33,7 +34,7 @@ Pour être efficaces, les affordances et les anti-affordances doivent être « d
 Un controlleur qui vous invite à le toucher avec votre main.
 <br/><br/><br/><br/><br/>
 
-## 3.2 Exemple anti-affordance
+### 3.2 Exemple anti-affordance
 ![](51OxJ1DhgAL.__AC_SX300_SY300_QL70_ML2_.jpg)<br/>
 Un cadre sur un mur de Steven Seagal
 
@@ -46,7 +47,7 @@ La perception des affordances aide les gens à découvrir les actions possibles 
 Boutons HTML/CSS
 <br/><br/><br/><br/><br/>
 
-# 3. Signifiants
+## 3. Signifiants
 
 Les affordances déterminent les actions possibles tandis que les signifiants indiquent à quel endroit l’action
 doit être réalisée. Nous avons besoin des deux termes. Les signifiants doivent communiquer
@@ -63,19 +64,19 @@ aussi des flèches et des dessins indiquant ce qui doit être manœuvré et dans
 quelle direction.
 
 
-## 3.1 Signalisation
+### 3.1 Signalisation
 
 - Son pour traverse piétonnière sur un coin de rue.
 - Lumière rouge pour arrêt sur une route.
 - Flèche pour glisser vers la droite ou la gauche dans un album photo sur une tablette.
 
-### 3.2 i18n
+#### 3.2 i18n
 
 L'internationalisation (aussi abrégée en "i18n") est l'ensemble des bonnes pratiques permettant à des produits ou des services d'être adaptés pour différents publics, d'une langue, d'une culture ou d'une région différente. La localisation est le processus complémentaire pour adapter un système à un public donné.
 
 <br/>
 
-## 3.3 Résumé
+### 3.3 Résumé
 • les affordances sont les interactions possibles entre des agents (personnes, animaux, machines) et l’environnement. Certaines sont visibles, d’autres non ;<br/>
 • les affordances visibles servent souvent de signifiants, mais cela peut s’avérer
 ambigu ;<br/>
@@ -88,7 +89,7 @@ On est obligé d'ajouter des signifiants pour le point A. On ne saurait pas si l
 Il n'y a ni affordance, ni signifiant dans B et C. Si on ne peut deviner quelles sont les actions possibles, c'est que la conception est mauvaise. Par contre, il est possible que cette conception soit volontaire pour une raison ou une autre.
 <br/><br/>
 
-# 4. Mapping (correspondances)
+## 4. Mapping (correspondances)
 
 Le mapping est un terme technique, emprunté aux mathématiques, qui indique
 la relation entre deux éléments. Supposons de nombreuses lampes au plafond
@@ -105,7 +106,7 @@ pour déplacer l’objet vers le haut.
 Une manette peut avoir un mapping sur mesure en fonction de la configuration de l'utilisateur.
 <br/>
 
-# 5. Feedbacks
+## 5. Feedbacks
 
 Le feedback – qui communique le résultat d’une action – est un concept bien
 connu en science du contrôle et en théorie de l’information. Le feedback doit être pensé. Toutes les actions doivent être confirmées. Une information peu importante doit être discrète ; en revanche, lorsqu’il y a une
@@ -123,7 +124,7 @@ Exemple de feedbacks:
 ![](ExpressiveETouche_02.jpg)
 Exemple d'un objet connecté à un logiciel.
 
-# 6. Contraintes
+## 6. Contraintes
 
 ![](lego.png)
 Figure Moto Lego. Le jouet est montré assemblé (A) et en pièces détachées (B). Il
@@ -137,7 +138,7 @@ arrière sur le corps ou de mettre à l’envers les éléments marqués « Poli
 
 
 
-## 6.1 Contraintes naturelles et physiques
+### 6.1 Contraintes naturelles et physiques
 Le monde a beaucoup de
 contraintes naturelles et physiques qui restreignent le comportement
 possible : l’ordre dans lequel les pièces s’emboîtent tout comme les directions dans lesquelles un objet peut bouger ou être manipulé. Ceci est le
@@ -149,21 +150,21 @@ objets, ce qu’il est possible de faire avec, à quoi il peut être attaché, e
 
 Les piles ont un sens prédéterminer selon le signifiants - ou +. 
 
-### 6.1.1 Systèmes anti-erreur
+#### 6.1.1 Systèmes anti-erreur
 
 Les systèmes anti-erreur sont une forme de contrainte physique. Les actions sont
 contraintes afin qu’une défaillance à une étape empêche la réalisation de l’étape
 suivante. Le démarrage d’une voiture est associé à un système anti-erreur. Le
 conducteur doit disposer d’un objet physique permettant d’utiliser la voiture.
 
-### 6.1.2 Interlock
+#### 6.1.2 Interlock
 
 L’interlock oblige à effectuer les opérations dans un ordre précis. Les fours à
 micro-ondes et les appareils dont l’intérieur est exposé à une tension élevée utilisent 
 des fonctions de verrouillage pour empêcher les gens de se mettre en
 danger.
 
-### 6.1.3 Lock-in
+#### 6.1.3 Lock-in
 
 Un système lock-in sert à maintenir une opération active en empêchant
 quelqu’un de l’arrêter de manière prématurée. De nombreuses applications
@@ -172,7 +173,7 @@ les quitter sans sauvegarder le travail.
 
 ![](lockin.png)
 
-### 6.1.4 Lockout
+#### 6.1.4 Lockout
 
 Alors qu’un système lock-in conserve une personne dans un espace précis ou
 empêche toute action tant que les opérations souhaitées n’ont pas été effectuées,
@@ -182,7 +183,7 @@ qu’un événement ne se produise.
 ![](lockout.png)
 
 
-## 6.2 Contraintes artificielles et culturelles
+### 6.2 Contraintes artificielles et culturelles
 Le savoir des contraintes culturelles et des conventions existe dans la tête.
 Les contraintes culturelles et les conventions sont des restrictions artificielles du comportement que l’on apprend et qui réduisent le nombre
 d’actions possibles, ne laissant dans la plupart des cas qu’une possibilité ou
@@ -191,7 +192,7 @@ s’appliquent à un grand nombre de circonstances.
 
 ![](const.png)
 
-## 6.3 Contraintes sémantiques
+### 6.3 Contraintes sémantiques
 
 **Le sens selon le contexte ou la situation.**
 
@@ -204,7 +205,7 @@ contraintes sémantiques reposent sur notre connaissance de la situation, mais
 aussi du monde.
 
 
-## 6.4 Contraintes logiques
+### 6.4 Contraintes logiques
 
 La lumière bleue sur la moto Lego pose un problème particulier. De nombreuses personnes n’ont pas la connaissance qui les aiderait. Toutefois, après
 avoir monté toutes les autres pièces de la moto, il ne reste qu’une seule pièce et
@@ -222,11 +223,11 @@ le bon fonctionnement, même dans une nouvelle situation.
 
 Si une contrainte n'est pas respectée lors d'une opération de modification ou de création, un message d'erreur approprié s'affiche. Par exemple, si une contrainte est créée pour limiter la valeur d'un champ dans une plage, un message d'erreur s'affiche si une valeur est spécifiée en dehors de la plage.
 
-# 7. Modèles conceptuels
+## 7. Modèles conceptuels
 
 Un modèle conceptuel explique, généralement de façon très simplifiée, le fonctionnement de quelque chose. Cela n’a besoin d’être ni long, ni précis dès lors que c’est utile. Les modèles conceptuels servent à comprendre comment les éléments vont se comporter et à savoir ce qu’il faut faire quand les choses ne se passent pas comme prévu. Un bon modèle conceptuel prévoit le résultat des actions.
 
-# 8. Les sept principes fondamentaux de la conception
+## 8. Les sept principes fondamentaux de la conception
 
 1 Qu’est-ce que je souhaite réaliser ?<br/>
 2 Quelles sont les alternatives aux séquences de l’action ?<br/>
@@ -252,6 +253,6 @@ une spatialisation. <br/><br/>
 
 <br/><br/>
 
-# Référence
+## Référence
 
 Norman, Don (2013), Le design des objets du quotidien, version traduite de *The design of everyday things*. Éditions Eyrolles (traduction), Basic Book (original).

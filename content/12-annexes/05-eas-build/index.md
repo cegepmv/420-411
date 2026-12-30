@@ -3,55 +3,71 @@ title = "Annexe E - React Native avec EAS build"
 weight = 5
 +++
 
-Il est possible de faire les builds sur un serveur Expo. Pour se faire, il suffit de s'inscrire et d'être très patient. C'est service qui est gratuit. Par contre, avec un abonnement, il est possible d'éxécuter les builds plus rapidement.
+Il est possible de faire les builds sur un serveur Expo. Pour ce faire, il suffit de s'inscrire et d'être très patient. C'est un service qui est gratuit. Par contre, avec un abonnement, il est possible d'exécuter les builds plus rapidement.
 
-# Installation expo-dev-client
+## Installation expo-dev-client
 
-    npx expo install expo-dev-client
+```bash
+npx expo install expo-dev-client
+```
 
-# Installation eas-cli (pour les builds)
+## Installation eas-cli (pour les builds)
 
-    npm install -g eas-cli
+```bash
+npm install -g eas-cli
+```
 
-# Tester le expo start dans le terminal
+## Tester le expo start dans le terminal
 
-    npx expo start
+```bash
+npx expo start
+```
 
-# Créer un compte sur expo.dev
+## Créer un compte sur expo.dev
 
 https://expo.dev
 
-# Login dans le terminal
+## Login dans le terminal
 
-    eas login
+```bash
+eas login
+```
 
-# Initialiser le projet eas
+## Initialiser le projet eas
 
-    eas init
+```bash
+eas init
+```
 
-# Pour iOS, enregistrer votre iPhone (ou autre device)
+## Pour iOS, enregistrer votre iPhone (ou autre device)
 
-    eas device:create
+```bash
+eas device:create
+```
 
-Suivre les instructions pour y ajouter votre profile.
+Suivre les instructions pour y ajouter votre profil.
 
 Voir https://docs.expo.dev/tutorial/eas/ios-development-build-for-devices/#provisioning-profile
 
-# Exécuter votre build iOS
+## Exécuter votre build iOS
 
-    eas build --platform ios --profile development
+```bash
+eas build --platform ios --profile development
+```
 
-# Exécuter votre build pour Android
+## Exécuter votre build pour Android
 
-    eas build --platform android --profile development
+```bash
+eas build --platform android --profile development
+```
 
-# Pour mettre votre téléphone en mode developper
+## Pour mettre votre téléphone en mode developer
 
 https://docs.expo.dev/guides/ios-developer-mode/
 
-# Référence
+## Référence
 
-Documentation officiel Expo:
+Documentation officielle Expo:
 https://docs.expo.dev
 
 Vidéo Youtube:

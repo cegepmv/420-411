@@ -4,68 +4,80 @@ weight = 6
 +++
 
 1. Rendez-vous dans Android Studio et cliquez sur le petit icône suivant:
-   ![](androiddevicemanager.png)
+
+   ![Icône du Device Manager dans Android Studio](androiddevicemanager.png)
 
 2. Cliquez sur le + en haut. Prenez l'option _create virtual device_.
-   ![](ajoutdevice.png)
 
-3. Choisissez une cellulaire dans la liste avec une version de API.
-   ![](listeDevice.png)
+   ![Bouton + et option Create Virtual Device](ajoutdevice.png)
+
+3. Choisissez un cellulaire dans la liste avec une version de API.
+
+   ![Liste des cellulaires virtuels proposés](listeDevice.png)
 
 4. Choisissez les options (version du API, etc.)
 
-5. Validez que le celullaire est dans la liste des devices.
-   ![](validationdevice.png)
+5. Validez que le cellulaire est dans la liste des devices.
+
+   ![Cellulaire virtuel présent dans la liste des devices](validationdevice.png)
 
 6. Maintenant, quand vous aurez à faire un test. Vous allez pouvoir sélectionner ce nouveau téléphone.
-   ![](executerAvecSimulateur.png)
 
-# Connectez votre téléphone avec Wifi (simulateur)
+   ![Sélection du nouveau téléphone pour exécuter un test](executerAvecSimulateur.png)
+
+## Connectez votre téléphone avec Wifi (simulateur)
 
 Toujours à l'aide de Android Studio, dans **Device Manager**.
 
 1. Cliquez sur le bouton Play de votre téléphone virtuel.
 
-![](startSim.png)
+   ![Bouton Play du téléphone virtuel dans Device Manager](startSim.png)
 
-Le cellulaire devrait être dans votre écran après son démarrage.
+   Le cellulaire devrait être dans votre écran après son démarrage.
 
-![](simExemple.png)
+   ![Téléphone virtuel démarré à l'écran](simExemple.png)
 
 2. Ouvrez un terminal et entrez la commande :
+
+   ```bash
    adb devices
+   ```
 
-Vous devriez voir au moins un emulateur connecté.
+   Vous devriez voir au moins un émulateur connecté.
 
-![](emulateurConnecte.png)
+   ![Résultat de adb devices avec un émulateur connecté](emulateurConnecte.png)
 
 3. Rendre votre cell en mode debug.
 
-Faites un recherche pour build number et cliquez sur build number 7 fois.
+   Faites une recherche pour build number et cliquez sur build number 7 fois.
 
-Ensuite, faites une recherche sur Wireless debug.
+   Ensuite, faites une recherche sur Wireless debug.
 
-Cliquez sur wireless debug en bas.
+   Cliquez sur wireless debug en bas.
 
-![](wirelessdebug.png)
+   ![Option Wireless debug dans les paramètres du téléphone](wirelessdebug.png)
 
-Acceptez les debug.
+   Acceptez les debug.
 
-![](acceptDebug.png)
+   ![Fenêtre pour accepter le debug](acceptDebug.png)
 
-# Validez votre device (simulator)
+## Validez votre device (simulator)
 
-    adb devices
+```bash
+adb devices
+```
 
 Votre device devrait être visible (device, non pas offline).
 
 Si vous avez plusieurs devices. Repartez le serveur.
 
-    adb kill-server
-    adb start-server
+```bash
+adb kill-server
+adb start-server
+```
 
-3. Il est maintenant possible de déployer votre application sur votre émulateur s'il n'est pas offline.
+4. Il est maintenant possible de déployer votre application sur votre émulateur s'il n'est pas offline.
 
-4. Fermer le simulateur lorsque vous avez terminer les tests.
+5. Fermer le simulateur lorsque vous avez terminé les tests.
 
-![](fermerSim.png)
+   ![Bouton pour fermer le simulateur](fermerSim.png)

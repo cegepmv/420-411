@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="335" viewBox="0 0 800 335" role="img" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Point focal créé par le contraste</title>
+<rect x="1" y="1" width="798" height="333" rx="12" fill="#f8fafc" stroke="#d1d5db" stroke-width="1.5"/>
+<rect x="40" y="30" width="720" height="240" rx="8" fill="#111827" stroke="none" stroke-width="1.5"/>
+<circle cx="110" cy="75" r="24" fill="#374151"/>
+<circle cx="226" cy="75" r="24" fill="#374151"/>
+<circle cx="342" cy="75" r="24" fill="#374151"/>
+<circle cx="458" cy="75" r="24" fill="#374151"/>
+<circle cx="574" cy="75" r="24" fill="#374151"/>
+<circle cx="690" cy="75" r="24" fill="#374151"/>
+<circle cx="110" cy="150" r="24" fill="#374151"/>
+<circle cx="226" cy="150" r="24" fill="#374151"/>
+<circle cx="342" cy="150" r="24" fill="#374151"/>
+<circle cx="458" cy="150" r="32" fill="#facc15"/>
+<path d="M449 136l24 14-24 14z" fill="#111827"/>
+<circle cx="574" cy="150" r="24" fill="#374151"/>
+<circle cx="690" cy="150" r="24" fill="#374151"/>
+<circle cx="110" cy="225" r="24" fill="#374151"/>
+<circle cx="226" cy="225" r="24" fill="#374151"/>
+<circle cx="342" cy="225" r="24" fill="#374151"/>
+<circle cx="458" cy="225" r="24" fill="#374151"/>
+<circle cx="574" cy="225" r="24" fill="#374151"/>
+<circle cx="690" cy="225" r="24" fill="#374151"/>
+<text x="400" y="308" font-size="17" fill="#6b7280" font-weight="400" text-anchor="middle" >Un fort contraste crée un point focal : l&#x27;œil va directement au bouton jaune.</text>
+</svg>
